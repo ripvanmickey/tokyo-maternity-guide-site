@@ -211,19 +211,19 @@ dialog::backdrop { background:#4a372b61 }
   .winter #home::before { background-image:url(assets/winter-mobile-still.svg?v=2) }
 }
 
-/* 日语版：英文祝福融入画面 */
-html[lang=ja].winter .greeting { width:1px; height:1px; min-width:0; padding:0; border:0; overflow:hidden; clip-path:inset(50%) }
-html[lang=ja].winter #home::before { background-image:url(assets/winter-xmas.svg?v=2) }
-html[lang=ja].winter.new-year #home::before { background-image:url(assets/winter-ny.svg?v=2) }
+/* 中日两版：英文祝福融入画面 */
+html.winter .greeting { width:1px; height:1px; min-width:0; padding:0; border:0; overflow:hidden; clip-path:inset(50%) }
+html.winter #home::before { background-image:url(assets/winter-xmas.svg?v=2) }
+html.winter.new-year #home::before { background-image:url(assets/winter-ny.svg?v=2) }
 @media (max-width:760px) {
-html[lang=ja].winter #home::before { background-image:url(assets/winter-xmas-mobile.svg?v=2) }
-html[lang=ja].winter.new-year #home::before { background-image:url(assets/winter-ny-mobile.svg?v=2) }
+html.winter #home::before { background-image:url(assets/winter-xmas-mobile.svg?v=2) }
+html.winter.new-year #home::before { background-image:url(assets/winter-ny-mobile.svg?v=2) }
 }
 @media (prefers-reduced-motion:reduce) {
-html[lang=ja].winter #home::before { background-image:url(assets/winter-xmas-still.svg?v=1) }
-html[lang=ja].winter.new-year #home::before { background-image:url(assets/winter-ny-still.svg?v=1) }
+html.winter #home::before { background-image:url(assets/winter-xmas-still.svg?v=1) }
+html.winter.new-year #home::before { background-image:url(assets/winter-ny-still.svg?v=1) }
 }
 @media (prefers-reduced-motion:reduce) and (max-width:760px) {
-html[lang=ja].winter #home::before { background-image:url(assets/winter-xmas-mobile-still.svg?v=1) }
-html[lang=ja].winter.new-year #home::before { background-image:url(assets/winter-ny-mobile-still.svg?v=1) }
+html.winter #home::before { background-image:url(assets/winter-xmas-mobile-still.svg?v=1) }
+html.winter.new-year #home::before { background-image:url(assets/winter-ny-mobile-still.svg?v=1) }
 }
