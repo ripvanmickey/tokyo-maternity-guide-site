@@ -30,6 +30,7 @@ section p,#try small { color:#5f4a3a }
 .winter #home::before { background-image:url(assets/winter.svg) }
 .winter #home h1 em { color:#b4433c }
 .winter .greeting { display:block; position:absolute; left:50%; transform:translateX(-50%); top:9%; border-radius:25px; background:#fffefa; color:#b4433c; padding:0 18px; border:1.5px solid #f0b8b0; white-space:nowrap; font-weight:bold; line-height:clamp(26px,2.36vw,40px) }
+@media (min-width:761px) { .winter .greeting { min-width:max(175px,12.15vw); text-align:center } }
 .winter:not(.new-year) .greeting span:first-child,.new-year .greeting span:last-child { display:inline }
 .winter #home > .btn::before { content:""; position:absolute; width:100%; aspect-ratio:200/38; background:url(assets/cap.svg) center/100% 100%; top:-30%; animation:pile 15s .8s cubic-bezier(.3,.6,.4,1) both; pointer-events:none }
 @keyframes pile { from { transform:scale(.5,0); opacity:0 } 15% { opacity:1 } }
@@ -69,7 +70,7 @@ section p,#try small { color:#5f4a3a }
 .details b { color:var(--accent); margin-top:2px; line-height:24px }
 small { display:block; font-size:12px; line-height:18px; color:#6f5846 }
 .shot { display:block; overflow:hidden; width:100%; border:2px solid #dfcdae; border-bottom:0; border-radius:20px 20px 0 0; background:#fbf7e9; flex:1; min-width:0 }
-.shot img { display:block; width:100%; margin-top:-10% }
+.shot img { display:block; width:calc(100% + 4px); margin:-10% -2px 0 }
 .card:first-child .details { width:54%; gap:12px; font-size:17px; line-height:30px; padding-top:4px }
 .card:first-child strong { font-size:36px; line-height:50px; margin-top:10px }
 .card:first-child small { font-size:14px; line-height:22px }
@@ -86,7 +87,8 @@ dialog::backdrop { background:#4a372b61 }
 .popup { height:min(556px,100dvh - 36px); display:grid; grid-template-columns:1fr 270px; gap:24px; padding:38px 64px 0 40px; overflow:auto; overscroll-behavior:contain }
 .popup h2 { font-size:32px; line-height:46px; margin:22px 0 18px }
 .popup ul { padding-left:18px; font-size:17px; line-height:36px }
-.popup li::marker { color:var(--accent) }
+.popup li { list-style:none; position:relative }
+.popup li::before { content:""; width:7px; height:7px; background:var(--accent); position:absolute; left:-17px; top:calc(.5lh - 3.5px); border-radius:50% }
 .popup small { margin-top:20px; line-height:20px }
 .popup .shot { margin-top:22px; height:496px }
 
@@ -169,17 +171,18 @@ dialog::backdrop { background:#4a372b61 }
   .card:first-child strong,.details strong { margin-top:6px; font-size:22px; line-height:32px }
   .card:first-child b { font-size:14px; margin-top:2px }
   .card:first-child small { font-size:12px; line-height:18px }
-  .trust { gap:clamp(8px,4vw,24px) }
-  .trust span { font-size:min(14px,3.58vw); gap:4px }
+  .trust { gap:min(6.16vw,24px) }
+  .trust span { font-size:min(14px,3.6vw); gap:8px }
   :lang(ja) .trust { gap:8px }
-  :lang(ja) .trust span { font-size:min(13px,3.34vw) }
-  .trust img { width:20px; height:20px }
+  :lang(ja) .trust span { font-size:min(13px,3.34vw); gap:4px }
+  .trust img { width:22px; height:22px }
   dialog { max-width:430px }
   .popup { display:block; height:min(696px,100dvh - 36px); padding:18px 22px 0 }
   .popup h2 { font-size:23px; line-height:34px; margin:12px 0 10px }
   .popup ul { font-size:15px; line-height:28px }
   .popup small { margin-top:8px }
   .popup .shot { width:min(250px,100%); margin:24px auto 0; height:414px }
+  #hosp .shot { margin-top:8px; height:410px }
   #try { padding-top:48px; min-height:984px }
   #try::before { background-image:url(assets/end-mobile.svg); background-size:min(200%,880px) auto }
   .winter #try::before { background-image:url(assets/snow-end-mobile.svg) }

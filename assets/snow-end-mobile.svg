@@ -121,7 +121,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" aria-label="山丘" width="390" height="56" viewBox="0 0 390 56" x="0" y="764">
 <path fill="#FFFFFF" d="M0 16.8Q187.2 -14.0 390.0 22.4V56H0Z"/>
 </svg>
-<svg x="100" y="675" width="40" height="57" viewBox="0 0 60 86" preserveAspectRatio="none" fill="none">
+<svg x="248" y="670" width="46" height="66" viewBox="0 0 60 86" preserveAspectRatio="none" fill="none">
 <g stroke="#4A3B2C" stroke-linejoin="round" stroke-linecap="round">
 <rect x="25.5" y="70" width="9" height="13" rx="2" fill="#C68B4F" stroke-width="2.6">
 </rect>
@@ -154,7 +154,7 @@
 <path transform="matrix(-1 0 0 1 60 0)" d="M5.500 71.500L14 58Q17.500 61 14.800 64Q15.500 68 11 67.800Q9.500 72.500 5.500 71.500Z" stroke="#4A3B2C" stroke-linejoin="round" fill="#fff" stroke-width="2">
 </path>
 </svg>
-<svg x="235" y="692" width="38" height="38" viewBox="0 0 64 64" fill="none">
+<svg x="100" y="690" width="44" height="44" viewBox="0 0 64 64" fill="none">
 <g stroke="#4A3B2C" stroke-linejoin="round" stroke-linecap="round">
 <path d="M16 50H48L45 61H19Z" fill="#E7B777" stroke-width="2.6">
 </path>
