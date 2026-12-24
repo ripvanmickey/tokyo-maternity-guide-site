@@ -27,13 +27,12 @@ section p,#try small { color:#5f4a3a }
 .down { position:absolute; left:calc(50% - 22px); bottom:1.4%; width:44px; height:44px; display:grid; place-items:center }
 .down::before { content:""; width:9px; height:9px; border:solid #287d5a; border-width:0 2.5px 2.5px 0; transform:rotate(45deg) }
 .winter #home { background:linear-gradient(#ddebf7,#f1eef7 50%,#fff1e2) }
-.winter #home::before { background-image:url(assets/winter.svg) }
+.winter #home::before { background-image:url(assets/winter.svg?v=2) }
 .winter #home h1 em { color:#b4433c }
 .winter .greeting { display:block; position:absolute; left:50%; transform:translateX(-50%); top:9%; border-radius:25px; background:#fffefa; color:#b4433c; padding:0 18px; border:1.5px solid #f0b8b0; white-space:nowrap; font-weight:bold; line-height:clamp(26px,2.36vw,40px) }
 @media (min-width:761px) { .winter .greeting { min-width:max(175px,12.15vw); text-align:center } }
 .winter:not(.new-year) .greeting span:first-child,.new-year .greeting span:last-child { display:inline }
-.winter #home > .btn::before { content:""; position:absolute; width:100%; aspect-ratio:200/38; background:url(assets/cap.svg) center/100% 100%; top:-30%; animation:pile 15s .8s cubic-bezier(.3,.6,.4,1) both; pointer-events:none }
-@keyframes pile { from { transform:scale(.5,0); opacity:0 } 15% { opacity:1 } }
+.winter #home > .btn::before { content:""; position:absolute; width:100%; aspect-ratio:200/38; background:url(assets/cap.svg?v=2) center/100% 100%; top:-30%; pointer-events:none }
 
 #journey { height:620px; padding-top:72px; background:linear-gradient(#cbead8,#edf7ee 45%,#fff9ec) }
 .winter #journey { background:linear-gradient(white,#edf5fa 45%,#fff9ec) }
@@ -95,7 +94,7 @@ dialog::backdrop { background:#4a372b61 }
 #try { min-height:936px; padding:72px 20px 160px; background:linear-gradient(#fbe6ec,#fff3ec 60%) }
 #try::before { background-image:url(assets/end.svg); background-size:min(200%,3200px) auto }
 .winter #try { background:linear-gradient(#fbe6ec,#e6eff8 60%,#ddebf7) }
-.winter #try::before { background-image:url(assets/snow-end.svg) }
+.winter #try::before { background-image:url(assets/snow-end.svg?v=2) }
 #try h2 { font-size:42px; line-height:60px }
 #try p { margin:12px auto 26px; font-size:19px; line-height:32px }
 .ways,.author { width:min(508px,100%); margin:auto; display:flex; gap:24px }
@@ -141,7 +140,7 @@ dialog::backdrop { background:#4a372b61 }
   :lang(ja) h2 { font-size:min(25px,6.2vw) }
   #home { height:clamp(720px,200vw,940px) }
   #home::before { background:url(assets/spring-mobile.svg) center bottom/auto 100% no-repeat }
-  .winter #home::before { background-image:url(assets/winter-mobile.svg) }
+  .winter #home::before { background-image:url(assets/winter-mobile.svg?v=2) }
   header { top:18px; left:5%; width:90%; gap:8px; font-size:14px }
   header strong { gap:8px; font-size:min(16px,4.1vw) }
   header img { width:34px }
@@ -185,7 +184,7 @@ dialog::backdrop { background:#4a372b61 }
   #hosp .shot { margin-top:8px; height:410px }
   #try { padding-top:48px; min-height:984px }
   #try::before { background-image:url(assets/end-mobile.svg); background-size:min(200%,880px) auto }
-  .winter #try::before { background-image:url(assets/snow-end-mobile.svg) }
+  .winter #try::before { background-image:url(assets/snow-end-mobile.svg?v=2) }
   #try h2 { font-size:min(25px,6.4vw); line-height:38px }
   #try p { font-size:14px; line-height:24px; margin:14px auto 26px }
   .ways,.author { max-width:390px; gap:12px }
@@ -204,9 +203,27 @@ dialog::backdrop { background:#4a372b61 }
   *,*::before { transition:none!important; animation:none!important }
   .pending:not(:focus) { opacity:1; transform:none }
   #home::before { background-image:url(assets/spring-still.svg) }
-  .winter #home::before { background-image:url(assets/winter-still.svg) }
+  .winter #home::before { background-image:url(assets/winter-still.svg?v=2) }
+  .winter #home > .btn::before { background-image:url(assets/cap-still.svg?v=2) }
 }
 @media (prefers-reduced-motion:reduce) and (max-width:760px) {
   #home::before { background-image:url(assets/spring-mobile-still.svg) }
-  .winter #home::before { background-image:url(assets/winter-mobile-still.svg) }
+  .winter #home::before { background-image:url(assets/winter-mobile-still.svg?v=2) }
+}
+
+/* 日语版：英文祝福融入画面 */
+html[lang=ja].winter .greeting { width:1px; height:1px; min-width:0; padding:0; border:0; overflow:hidden; clip-path:inset(50%) }
+html[lang=ja].winter #home::before { background-image:url(assets/winter-xmas.svg?v=2) }
+html[lang=ja].winter.new-year #home::before { background-image:url(assets/winter-ny.svg?v=2) }
+@media (max-width:760px) {
+html[lang=ja].winter #home::before { background-image:url(assets/winter-xmas-mobile.svg?v=2) }
+html[lang=ja].winter.new-year #home::before { background-image:url(assets/winter-ny-mobile.svg?v=2) }
+}
+@media (prefers-reduced-motion:reduce) {
+html[lang=ja].winter #home::before { background-image:url(assets/winter-xmas-still.svg?v=1) }
+html[lang=ja].winter.new-year #home::before { background-image:url(assets/winter-ny-still.svg?v=1) }
+}
+@media (prefers-reduced-motion:reduce) and (max-width:760px) {
+html[lang=ja].winter #home::before { background-image:url(assets/winter-xmas-mobile-still.svg?v=1) }
+html[lang=ja].winter.new-year #home::before { background-image:url(assets/winter-ny-mobile-still.svg?v=1) }
 }
