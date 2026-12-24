@@ -1,4 +1,4 @@
-<svg class="sc m" xmlns="http://www.w3.org/2000/svg" viewBox="-195 0 780 780" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" class="sc m" viewBox="-195 0 780 780" role="img">
 
 <defs><linearGradient id="kw" x1="0" y1="0" x2="0" y2="1"><stop offset=".45" stop-color="#fff"/><stop offset="1" stop-color="#DCE9F4"/></linearGradient><linearGradient id="km" x1="0" y1="0" x2="0" y2="1"><stop offset=".7" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><linearGradient id="kv" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#DCE9F4" stop-opacity=".6"/><stop offset="1" stop-color="#DCE9F4" stop-opacity="0"/></linearGradient><radialGradient id="ks"><stop stop-color="#A9C4DA" stop-opacity=".5"/><stop offset="1" stop-color="#A9C4DA" stop-opacity="0"/></radialGradient>
 <linearGradient id="sm" x1="0" y1="0" x2="0" y2="1">
@@ -12,7 +12,7 @@
 </defs>
 <rect x="-195" width="780" height="780" fill="url(#sm)">
 </rect>
-<circle cx="195" cy="475" r="115" fill="#FCE7A9" opacity=".7">
+<circle cx="195" cy="490" r="100" fill="#FCE7A9" opacity=".7">
 </circle>
 <svg x="24" y="380" width="76" height="32" viewBox="0 0 120 50" opacity="0.85">
 <path fill="#fff" d="M20 48a18 18 0 1 1 6-35 26 26 0 0 1 48-3 20 20 0 0 1 28 15 12 12 0 0 1-2 23Z">

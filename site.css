@@ -13,11 +13,10 @@ em { font-style:normal; color:#2a7f5b }
 .btn { background:#287d5a; color:white }
 .lang,.copy,.close { color:#287d5a; border:1.5px solid #a9dbc0; background:#fffefaed }
 #home { height:max(610px,56.94445vw); background:linear-gradient(#fff3ec,#fbe2d9 45%,#fff1da) }
-#home::before,#try::before { content:""; position:absolute; inset:0; z-index:-1; background:url(assets/spring.svg) center bottom/100% auto no-repeat; pointer-events:none }
+#home::before,#try::before { content:""; position:absolute; inset:0; z-index:-1; background:url(assets/spring.svg?v=3) center bottom/100% auto no-repeat; pointer-events:none }
 header { position:absolute; top:clamp(16px,1.945vw,36px); left:5.555%; width:88.89%; display:flex; gap:14px; align-items:center }
 header strong { display:flex; align-items:center; margin-right:auto; font-size:20px; gap:10px }
 header img { width:42px; border-radius:10px }
-header .btn { width:124px }
 .lang { width:92px }
 #home h1 { position:absolute; width:100%; top:13.66%; font-size:clamp(40px,4.444vw,84px); line-height:1.375 }
 h1 em { color:#a9560f }
@@ -27,7 +26,7 @@ section p,#try small { color:#5f4a3a }
 .down { position:absolute; left:calc(50% - 22px); bottom:1.4%; width:44px; height:44px; display:grid; place-items:center }
 .down::before { content:""; width:9px; height:9px; border:solid #287d5a; border-width:0 2.5px 2.5px 0; transform:rotate(45deg) }
 .winter #home { background:linear-gradient(#ddebf7,#f1eef7 50%,#fff1e2) }
-.winter #home::before { background-image:url(assets/winter.svg?v=2) }
+.winter #home::before { background-image:url(assets/winter.svg?v=3) }
 .winter #home h1 em { color:#b4433c }
 .winter .greeting { display:block; position:absolute; left:50%; transform:translateX(-50%); top:9%; border-radius:25px; background:#fffefa; color:#b4433c; padding:0 18px; border:1.5px solid #f0b8b0; white-space:nowrap; font-weight:bold; line-height:clamp(26px,2.36vw,40px) }
 @media (min-width:761px) { .winter .greeting { min-width:max(175px,12.15vw); text-align:center } }
@@ -94,7 +93,7 @@ dialog::backdrop { background:#4a372b61 }
 #try { min-height:936px; padding:72px 20px 160px; background:linear-gradient(#fbe6ec,#fff3ec 60%) }
 #try::before { background-image:url(assets/end.svg); background-size:min(200%,3200px) auto }
 .winter #try { background:linear-gradient(#fbe6ec,#e6eff8 60%,#ddebf7) }
-.winter #try::before { background-image:url(assets/snow-end.svg?v=2) }
+.winter #try::before { background-image:url(assets/snow-end.svg?v=4) }
 #try h2 { font-size:42px; line-height:60px }
 #try p { margin:12px auto 26px; font-size:19px; line-height:32px }
 .ways,.author { width:min(508px,100%); margin:auto; display:flex; gap:24px }
@@ -130,7 +129,6 @@ dialog::backdrop { background:#4a372b61 }
   header { left:3%; width:94% }
   header strong { font-size:16px }
   header img { width:34px }
-  header .btn { width:96px; font-size:14px }
   .lang { width:78px; font-size:14px }
 }
 @media (max-width:760px) {
@@ -139,13 +137,12 @@ dialog::backdrop { background:#4a372b61 }
   h2 { font-size:min(26px,6.67vw); line-height:38px }
   :lang(ja) h2 { font-size:min(25px,6.2vw) }
   #home { height:clamp(720px,200vw,940px) }
-  #home::before { background:url(assets/spring-mobile.svg) center bottom/auto 100% no-repeat }
-  .winter #home::before { background-image:url(assets/winter-mobile.svg?v=2) }
+  #home::before { background:url(assets/spring-mobile.svg?v=3) center bottom/auto 100% no-repeat }
+  .winter #home::before { background-image:url(assets/winter-mobile.svg?v=3) }
   header { top:18px; left:5%; width:90%; gap:8px; font-size:14px }
   header strong { gap:8px; font-size:min(16px,4.1vw) }
   header img { width:34px }
   .lang { width:18% }
-  header .btn { width:27% }
   #home h1 { font-size:clamp(30px,8.72vw,42px); line-height:1.41; top:13.33% }
   #home p { top:27.44%; font-size:min(15px,3.84vw); line-height:26px }
   #home > .btn { top:36.67%; width:184px; height:50px; font-size:17px }
@@ -184,7 +181,7 @@ dialog::backdrop { background:#4a372b61 }
   #hosp .shot { margin-top:8px; height:410px }
   #try { padding-top:48px; min-height:984px }
   #try::before { background-image:url(assets/end-mobile.svg); background-size:min(200%,880px) auto }
-  .winter #try::before { background-image:url(assets/snow-end-mobile.svg?v=2) }
+  .winter #try::before { background-image:url(assets/snow-end-mobile.svg?v=4) }
   #try h2 { font-size:min(25px,6.4vw); line-height:38px }
   #try p { font-size:14px; line-height:24px; margin:14px auto 26px }
   .ways,.author { max-width:390px; gap:12px }
@@ -202,28 +199,71 @@ dialog::backdrop { background:#4a372b61 }
   html { scroll-behavior:auto }
   *,*::before { transition:none!important; animation:none!important }
   .pending:not(:focus) { opacity:1; transform:none }
-  #home::before { background-image:url(assets/spring-still.svg) }
-  .winter #home::before { background-image:url(assets/winter-still.svg?v=2) }
+  #home::before { background-image:url(assets/spring-still.svg?v=3) }
+  .winter #home::before { background-image:url(assets/winter-still.svg?v=3) }
   .winter #home > .btn::before { background-image:url(assets/cap-still.svg?v=2) }
 }
 @media (prefers-reduced-motion:reduce) and (max-width:760px) {
-  #home::before { background-image:url(assets/spring-mobile-still.svg) }
-  .winter #home::before { background-image:url(assets/winter-mobile-still.svg?v=2) }
+  #home::before { background-image:url(assets/spring-mobile-still.svg?v=3) }
+  .winter #home::before { background-image:url(assets/winter-mobile-still.svg?v=3) }
 }
 
 /* 中日两版：英文祝福融入画面 */
 html.winter .greeting { width:1px; height:1px; min-width:0; padding:0; border:0; overflow:hidden; clip-path:inset(50%) }
-html.winter #home::before { background-image:url(assets/winter-xmas.svg?v=2) }
-html.winter.new-year #home::before { background-image:url(assets/winter-ny.svg?v=2) }
+html.winter #home::before { background-image:url(assets/winter-xmas.svg?v=3) }
+html.winter.new-year #home::before { background-image:url(assets/winter-ny.svg?v=3) }
 @media (max-width:760px) {
-html.winter #home::before { background-image:url(assets/winter-xmas-mobile.svg?v=2) }
-html.winter.new-year #home::before { background-image:url(assets/winter-ny-mobile.svg?v=2) }
+html.winter #home::before { background-image:url(assets/winter-xmas-mobile.svg?v=3) }
+html.winter.new-year #home::before { background-image:url(assets/winter-ny-mobile.svg?v=3) }
 }
 @media (prefers-reduced-motion:reduce) {
-html.winter #home::before { background-image:url(assets/winter-xmas-still.svg?v=1) }
-html.winter.new-year #home::before { background-image:url(assets/winter-ny-still.svg?v=1) }
+html.winter #home::before { background-image:url(assets/winter-xmas-still.svg?v=3) }
+html.winter.new-year #home::before { background-image:url(assets/winter-ny-still.svg?v=3) }
 }
 @media (prefers-reduced-motion:reduce) and (max-width:760px) {
-html.winter #home::before { background-image:url(assets/winter-xmas-mobile-still.svg?v=1) }
-html.winter.new-year #home::before { background-image:url(assets/winter-ny-mobile-still.svg?v=1) }
+html.winter #home::before { background-image:url(assets/winter-xmas-mobile-still.svg?v=3) }
+html.winter.new-year #home::before { background-image:url(assets/winter-ny-mobile-still.svg?v=3) }
 }
+
+/* v3：底版与节日版共用版位 */
+@media (min-width:761px) {
+#home { --b:max(610px,56.94445vw); height:clamp(var(--b),100svh,calc(var(--b)*1.115)) }
+#home::before { background-size:auto calc(var(--b)*1.14634) }
+.winter #home::before,html.winter.new-year #home::before { background-position:center -1.389vw,center bottom; background-size:100% auto,auto calc(var(--b)*1.14634) }
+html.winter #home::before { background-image:url(assets/lights.svg?v=3),url(assets/winter-xmas.svg?v=3) }
+html.winter.new-year #home::before { background-image:url(assets/lights.svg?v=3),url(assets/winter-ny.svg?v=3) }
+#home h1,.winter #home h1 { top:calc(var(--b)*.1366) }
+#home p { top:calc(var(--b)*.3707) }
+#home > .btn,.winter #home > .btn { top:calc(var(--b)*.439); width:clamp(196px,16.1vw,284px); height:calc(var(--b)*.078); font-size:clamp(18px,1.39vw,24px) }
+}
+@media (min-width:761px) and (prefers-reduced-motion:reduce) {
+html.winter #home::before { background-image:url(assets/lights-still.svg?v=3),url(assets/winter-xmas-still.svg?v=3) }
+html.winter.new-year #home::before { background-image:url(assets/lights-still.svg?v=3),url(assets/winter-ny-still.svg?v=3) }
+}
+@media (max-width:760px) {
+#home > .btn { width:208px; height:54px; font-size:18px }
+}
+/* 页尾飘雪 */
+.winter #try::before { background-image:url(assets/snow-end.svg?v=4) }
+@media (max-width:760px) { .winter #try::before { background-image:url(assets/snow-end-mobile.svg?v=4) } }
+@media (prefers-reduced-motion:reduce) { .winter #try::before { background-image:url(assets/snow-end-still.svg?v=4) } }
+@media (prefers-reduced-motion:reduce) and (max-width:760px) { .winter #try::before { background-image:url(assets/snow-end-mobile-still.svg?v=4) } }
+/* 平板：彩灯放低到导航下方 */
+@media (min-width:761px) and (max-width:900px) { html.winter #home::before,html.winter.new-year #home::before { background-position:center top,center bottom } }
+/* 日语大标题：压缩全角标点，句末「。」悬挂，按文字本身居中 */
+:lang(ja) :is(h1,h2,.card strong) { font-feature-settings:"palt" }
+.hang { margin-right:-.4em }
+
+/* 按钮：小程序组件 NookButton（Figma 10:258），主按钮 PrimaryMint，次按钮 SoftCream */
+.btn { --lip:5px; background:#44b383; box-shadow:inset 0 calc(var(--lip)*-1) 1.8px #2e8e64f2; padding-bottom:var(--lip); transition:transform .18s ease,box-shadow .18s ease }
+.lang,.copy { --lip:4px; background:#fff6e5; color:#5a4634; border:1.5px solid #e5bc8b; box-shadow:inset 0 calc(var(--lip)*-1) 1.5px #edd4b2e6; padding-bottom:3px; transition:transform .18s ease,box-shadow .18s ease }
+.btn:active { transform:translateY(2px) scale(.988); box-shadow:inset 0 -2px 1px #247652f2 }
+.lang:active,.copy:active { transform:translateY(1px) scale(.988); box-shadow:none }
+#home > .btn { --lip:6px }
+#home > .btn:active { transform:translate(-50%,2px) scale(.988) }
+.winter #home > .btn { padding:4px 0 0 }
+
+/* 绿色强调文字与按钮同色 */
+em,.ways [lang],.author b { color:#44b383 }
+.down::before { border-color:#44b383 }
+.mint { --accent:#44b383 }

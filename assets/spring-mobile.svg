@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-195 0 780 780">
-<circle cx="195" cy="475" r="115" fill="#FCE7A9" opacity=".7">
+<circle cx="195" cy="490" r="100" fill="#FCE7A9" opacity=".7">
 </circle>
 <style>@media(prefers-reduced-motion:no-preference){.cloud{animation:float 14s ease-in-out infinite}@keyframes float{50%{transform:translateX(26px)}}}</style>
 <g class="cloud" opacity="0.85" style="animation-delay: 0s;">

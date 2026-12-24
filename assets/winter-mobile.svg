@@ -1,4 +1,4 @@
-<svg class="sc m" xmlns="http://www.w3.org/2000/svg" viewBox="-195 0 780 780" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" class="sc m" viewBox="-195 0 780 780" role="img">
 <style>.far{animation:fall 24s linear infinite;opacity:.8}.mid{animation:fall 16s linear infinite}.d .far,.d .mid{--h:820px}.m .far,.m .mid{--h:780px}@keyframes fall{to{transform:translateY(var(--h))}}
 .near{animation:drift 12s linear infinite}@keyframes drift{0%{transform:translate(0,-30px)}25%{transform:translate(20px,190px)}50%{transform:translate(0,410px)}75%{transform:translate(-20px,620px)}86%{opacity:1}90%,100%{opacity:0}100%{transform:translate(0,840px)}}
 .spin{animation:spin 18s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
@@ -17,7 +17,7 @@
 </defs>
 <rect x="-195" width="780" height="780" fill="url(#sm)">
 </rect>
-<circle cx="195" cy="475" r="115" fill="#FCE7A9" opacity=".7">
+<circle cx="195" cy="490" r="100" fill="#FCE7A9" opacity=".7">
 </circle>
 <svg x="24" y="380" width="76" height="32" viewBox="0 0 120 50" opacity="0.85">
 <path fill="#fff" d="M20 48a18 18 0 1 1 6-35 26 26 0 0 1 48-3 20 20 0 0 1 28 15 12 12 0 0 1-2 23Z">

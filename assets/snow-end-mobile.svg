@@ -1,106 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-195 0 780 820">
-<clipPath id="margin"><path clip-rule="evenodd" d="M0 0H390V820H0Z M10 0H380V620H10Z"/></clipPath>
-<g clip-path="url(#margin)"><g class="far" fill="#fff">
-<g>
-<circle cx="126" cy="118" r="2.4">
-</circle>
-<circle cx="28" cy="418" r="2.0">
-</circle>
-<circle cx="23" cy="396" r="1.6">
-</circle>
-<circle cx="169" cy="54" r="1.7">
-</circle>
-<circle cx="166" cy="645" r="1.7">
-</circle>
-<circle cx="87" cy="489" r="2.7">
-</circle>
-<circle cx="225" cy="309" r="2.8">
-</circle>
-<circle cx="18" cy="670" r="1.9">
-</circle>
-<circle cx="56" cy="92" r="2.0">
-</circle>
-<circle cx="318" cy="141" r="2.3">
-</circle>
-<circle cx="249" cy="290" r="2.3">
-</circle>
-<circle cx="24" cy="46" r="1.8">
-</circle>
-<circle cx="265" cy="334" r="2.0">
-</circle>
-<circle cx="228" cy="353" r="2.0">
-</circle>
-<circle cx="310" cy="545" r="1.9">
-</circle>
-<circle cx="224" cy="410" r="2.7">
-</circle>
-<circle cx="284" cy="225" r="2.8">
-</circle>
-<circle cx="46" cy="326" r="2.5">
-</circle>
-<circle cx="59" cy="381" r="1.6">
-</circle>
-<circle cx="261" cy="596" r="2.3">
-</circle>
-<circle cx="341" cy="245" r="2.4">
-</circle>
-<circle cx="232" cy="452" r="2.1">
-</circle>
-<circle cx="328" cy="737" r="2.2">
-</circle>
-</g>
-<g transform="translate(0 -780)">
-<circle cx="126" cy="118" r="2.4">
-</circle>
-<circle cx="28" cy="418" r="2.0">
-</circle>
-<circle cx="23" cy="396" r="1.6">
-</circle>
-<circle cx="169" cy="54" r="1.7">
-</circle>
-<circle cx="166" cy="645" r="1.7">
-</circle>
-<circle cx="87" cy="489" r="2.7">
-</circle>
-<circle cx="225" cy="309" r="2.8">
-</circle>
-<circle cx="18" cy="670" r="1.9">
-</circle>
-<circle cx="56" cy="92" r="2.0">
-</circle>
-<circle cx="318" cy="141" r="2.3">
-</circle>
-<circle cx="249" cy="290" r="2.3">
-</circle>
-<circle cx="24" cy="46" r="1.8">
-</circle>
-<circle cx="265" cy="334" r="2.0">
-</circle>
-<circle cx="228" cy="353" r="2.0">
-</circle>
-<circle cx="310" cy="545" r="1.9">
-</circle>
-<circle cx="224" cy="410" r="2.7">
-</circle>
-<circle cx="284" cy="225" r="2.8">
-</circle>
-<circle cx="46" cy="326" r="2.5">
-</circle>
-<circle cx="59" cy="381" r="1.6">
-</circle>
-<circle cx="261" cy="596" r="2.3">
-</circle>
-<circle cx="341" cy="245" r="2.4">
-</circle>
-<circle cx="232" cy="452" r="2.1">
-</circle>
-<circle cx="328" cy="737" r="2.2">
-</circle>
-</g>
-</g>
-</g>
-
-<svg xmlns="http://www.w3.org/2000/svg" aria-label="山丘" width="390" height="210" viewBox="0 0 390 210" x="0" y="610">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-195 -240 780 1060">
+<style>.far{animation:fall 26s linear infinite}.mid{animation:fall 17s linear infinite}@keyframes fall{to{transform:translateY(1060px)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style><g opacity=".85"><g class="far" fill="#fff"><g id="far"><circle cx="-45" cy="640" r="1.7"/><circle cx="-12" cy="-219" r="1.9"/><circle cx="123" cy="716" r="2.1"/><circle cx="-106" cy="34" r="2.8"/><circle cx="-146" cy="417" r="2.1"/><circle cx="320" cy="119" r="2.4"/><circle cx="193" cy="449" r="2.7"/><circle cx="259" cy="-89" r="1.7"/><circle cx="543" cy="278" r="1.8"/><circle cx="543" cy="374" r="2.5"/><circle cx="492" cy="63" r="2.0"/><circle cx="490" cy="-97" r="2.5"/><circle cx="-119" cy="492" r="2.4"/><circle cx="546" cy="654" r="2.2"/><circle cx="-41" cy="-81" r="2.2"/><circle cx="203" cy="-164" r="2.7"/><circle cx="201" cy="503" r="1.9"/><circle cx="-5" cy="-227" r="2.0"/><circle cx="13" cy="209" r="2.1"/><circle cx="456" cy="705" r="1.8"/><circle cx="114" cy="-64" r="2.4"/><circle cx="565" cy="-26" r="2.5"/><circle cx="39" cy="-226" r="2.5"/><circle cx="72" cy="-60" r="2.1"/><circle cx="-14" cy="195" r="2.1"/><circle cx="131" cy="384" r="1.9"/><circle cx="-121" cy="-150" r="1.7"/><circle cx="211" cy="142" r="2.6"/><circle cx="199" cy="511" r="2.8"/><circle cx="-146" cy="-222" r="1.8"/><circle cx="106" cy="368" r="2.5"/><circle cx="79" cy="783" r="1.6"/><circle cx="457" cy="-17" r="2.7"/><circle cx="-169" cy="783" r="2.5"/><circle cx="578" cy="375" r="1.8"/><circle cx="561" cy="228" r="1.7"/><circle cx="277" cy="287" r="2.2"/><circle cx="-74" cy="-111" r="2.3"/><circle cx="158" cy="-106" r="2.1"/><circle cx="371" cy="518" r="2.2"/><circle cx="112" cy="142" r="1.9"/><circle cx="-41" cy="233" r="1.7"/><circle cx="371" cy="511" r="2.3"/><circle cx="-177" cy="146" r="2.1"/><circle cx="-122" cy="786" r="2.5"/><circle cx="197" cy="507" r="1.8"/><circle cx="-16" cy="317" r="2.5"/><circle cx="310" cy="-233" r="2.3"/><circle cx="514" cy="548" r="2.7"/><circle cx="571" cy="-3" r="2.0"/><circle cx="232" cy="795" r="2.0"/><circle cx="539" cy="662" r="2.2"/><circle cx="293" cy="774" r="2.5"/><circle cx="36" cy="656" r="1.8"/><circle cx="94" cy="776" r="2.6"/><circle cx="48" cy="68" r="2.3"/><circle cx="462" cy="485" r="2.7"/><circle cx="373" cy="630" r="2.3"/><circle cx="88" cy="213" r="2.2"/><circle cx="218" cy="648" r="1.9"/><circle cx="-141" cy="537" r="1.9"/><circle cx="132" cy="-116" r="2.6"/><circle cx="19" cy="69" r="2.6"/><circle cx="198" cy="54" r="2.7"/><circle cx="126" cy="143" r="2.8"/><circle cx="421" cy="552" r="1.9"/><circle cx="439" cy="392" r="2.6"/><circle cx="92" cy="588" r="2.6"/><circle cx="108" cy="454" r="2.5"/><circle cx="580" cy="736" r="2.5"/><circle cx="-88" cy="407" r="2.4"/><circle cx="-127" cy="250" r="2.6"/><circle cx="511" cy="741" r="1.7"/><circle cx="279" cy="677" r="2.4"/><circle cx="55" cy="-199" r="2.7"/><circle cx="475" cy="453" r="2.0"/><circle cx="451" cy="624" r="2.5"/><circle cx="273" cy="98" r="2.0"/><circle cx="84" cy="106" r="2.2"/><circle cx="-106" cy="525" r="2.0"/></g><use href="#far" y="-1060"/></g></g><svg xmlns="http://www.w3.org/2000/svg" aria-label="山丘" width="390" height="210" viewBox="0 0 390 210" x="0" y="610">
 <path fill="#E3EEF6" d="M0 94.5Q89.7 -31.5 195.0 73.5Q300.3 178.5 390.0 42.0V210H0Z"/>
 </svg>
 <svg xmlns="http://www.w3.org/2000/svg" aria-label="山丘" width="390" height="140" viewBox="0 0 390 140" x="0" y="680">
@@ -121,6 +20,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" aria-label="山丘" width="390" height="56" viewBox="0 0 390 56" x="0" y="764">
 <path fill="#FFFFFF" d="M0 16.8Q187.2 -14.0 390.0 22.4V56H0Z"/>
 </svg>
+<path fill="#E3EEF6" d="M0 704.5 Q-97.5 744.5 -195 704.5 V820H0Z M390 652 Q487.5 692 585 652 V820H390Z"/>
+<path fill="#CBDFEC" d="M0 729 Q-97.5 693 -195 729 V820H0Z M390 743 Q487.5 707 585 743 V820H390Z"/>
+<path fill="#FFFFFF" d="M0 780.8 Q-97.5 795.8 -195 780.8 V820H0Z M390 786.4 Q487.5 801.4 585 786.4 V820H390Z"/>
+<g class="mid" fill="#fff"><g id="mid"><circle cx="-70" cy="30" r="3.5"/><circle cx="141" cy="589" r="3.1"/><circle cx="-21" cy="71" r="3.2"/><circle cx="390" cy="-124" r="3.1"/><circle cx="239" cy="540" r="4.1"/><circle cx="241" cy="106" r="4.1"/><circle cx="379" cy="268" r="3.7"/><circle cx="535" cy="817" r="4.2"/><circle cx="-92" cy="106" r="3.5"/><circle cx="-63" cy="568" r="3.1"/><circle cx="497" cy="381" r="3.8"/><circle cx="129" cy="753" r="3.8"/><circle cx="504" cy="738" r="3.9"/><circle cx="572" cy="279" r="3.5"/><circle cx="463" cy="320" r="3.4"/><circle cx="336" cy="264" r="3.2"/><circle cx="459" cy="290" r="4.3"/><circle cx="221" cy="753" r="3.4"/><circle cx="-25" cy="318" r="4.0"/><circle cx="448" cy="446" r="3.2"/><circle cx="112" cy="-203" r="3.5"/><circle cx="542" cy="128" r="3.9"/><circle cx="290" cy="-88" r="3.9"/><circle cx="-133" cy="-44" r="3.8"/><circle cx="-96" cy="782" r="3.6"/><circle cx="297" cy="783" r="3.1"/><circle cx="584" cy="-198" r="3.8"/><circle cx="317" cy="805" r="3.5"/><circle cx="543" cy="449" r="3.6"/><circle cx="-63" cy="10" r="3.5"/><circle cx="75" cy="154" r="4.1"/><circle cx="97" cy="426" r="3.1"/><circle cx="-85" cy="513" r="4.2"/><circle cx="49" cy="-206" r="3.3"/><circle cx="86" cy="148" r="3.7"/><circle cx="40" cy="446" r="4.0"/><circle cx="416" cy="546" r="3.8"/><circle cx="8" cy="652" r="3.4"/><circle cx="476" cy="234" r="3.8"/><circle cx="194" cy="453" r="3.4"/></g><use href="#mid" y="-1060"/></g>
 <svg x="248" y="670" width="46" height="66" viewBox="0 0 60 86" preserveAspectRatio="none" fill="none">
 <g stroke="#4A3B2C" stroke-linejoin="round" stroke-linecap="round">
 <rect x="25.5" y="70" width="9" height="13" rx="2" fill="#C68B4F" stroke-width="2.6">
@@ -181,8 +84,4 @@
 <path d="M28.7 2.5C33 6 41 13 46.300 17.800C45 20.600 42.600 20 41.400 18.400C40 17.400 38.400 18 37.600 20.400C36.400 23.600 33.200 23 32.600 20C31.600 17.800 29 18.200 27.400 19C25.400 20 25 23.800 22.400 23.400C20 23 20.600 19.400 18.200 18.800C16 18.400 15 21 12.800 20.400C11.400 20 10.800 18.800 11.200 17.800C16 13.400 24 6.400 28.700 2.500Z" fill="#fff" stroke-width="2.6">
 </path>
 </g>
-</svg>
-<path fill="#E3EEF6" d="M0 704.5 Q-97.5 744.5 -195 704.5 V820H0Z M390 652 Q487.5 692 585 652 V820H390Z"/>
-<path fill="#CBDFEC" d="M0 729 Q-97.5 693 -195 729 V820H0Z M390 743 Q487.5 707 585 743 V820H390Z"/>
-<path fill="#FFFFFF" d="M0 780.8 Q-97.5 795.8 -195 780.8 V820H0Z M390 786.4 Q487.5 801.4 585 786.4 V820H390Z"/>
-</svg>
+</svg></svg>
