@@ -91,7 +91,7 @@ dialog::backdrop { background:#4a372b61 }
 .popup .shot { margin-top:22px; height:496px }
 
 #try { min-height:936px; padding:72px 20px 160px; background:linear-gradient(#fbe6ec,#fff3ec 60%) }
-#try::before { background-image:url(assets/end.svg); background-size:min(100%,1600px) auto }
+#try::before { background-image:url(assets/end.svg); background-size:min(200%,3200px) auto }
 .winter #try { background:linear-gradient(#fbe6ec,#e6eff8 60%,#ddebf7) }
 .winter #try::before { background-image:url(assets/snow-end.svg) }
 #try h2 { font-size:42px; line-height:60px }
@@ -181,7 +181,7 @@ dialog::backdrop { background:#4a372b61 }
   .popup small { margin-top:8px }
   .popup .shot { width:min(250px,100%); margin:24px auto 0; height:414px }
   #try { padding-top:48px; min-height:984px }
-  #try::before { background-image:url(assets/end-mobile.svg); background-size:100% auto }
+  #try::before { background-image:url(assets/end-mobile.svg); background-size:min(200%,880px) auto }
   .winter #try::before { background-image:url(assets/snow-end-mobile.svg) }
   #try h2 { font-size:min(25px,6.4vw); line-height:38px }
   #try p { font-size:14px; line-height:24px; margin:14px auto 26px }
@@ -195,10 +195,6 @@ dialog::backdrop { background:#4a372b61 }
   .author strong { font-size:19px; line-height:28px }
   .author a.btn { width:100%; display:flex; font-size:15px }
   #try small { font-size:12px; line-height:20px }
-}
-@media (min-width:471px) and (max-width:760px) {
-  #home::before { background-size:auto 100% }
-  #try::before { background-size:440px auto }
 }
 @media (prefers-reduced-motion:reduce) {
   html { scroll-behavior:auto }

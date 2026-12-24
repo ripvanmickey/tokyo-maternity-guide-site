@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 780">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-720 0 2880 780">
 <svg xmlns="http://www.w3.org/2000/svg" aria-label="山丘" width="1440" height="240" viewBox="0 0 1440 240" x="0" y="540">
 <path fill="#D9EFDD" d="M0 108.0Q331.2 -36.0 720.0 84.0Q1108.8 204.0 1440.0 48.0V240H0Z">
 </path>
@@ -31,4 +31,7 @@
 <path fill="#CBEAD8" d="M0 22.8Q691.2 -19.0 1440.0 30.4V76H0Z">
 </path>
 </svg>
+<path fill="#D9EFDD" d="M0 648 Q-360 688 -720 648 V780H0Z M1440 588 Q1800 628 2160 588 V780H1440Z"/>
+<path fill="#A9DBC0" d="M0 672.8 Q-360 636.8 -720 672.8 V780H0Z M1440 689.2 Q1800 653.2 2160 689.2 V780H1440Z"/>
+<path fill="#CBEAD8" d="M0 726.8 Q-360 741.8 -720 726.8 V780H0Z M1440 734.4 Q1800 749.4 2160 734.4 V780H1440Z"/>
 </svg>

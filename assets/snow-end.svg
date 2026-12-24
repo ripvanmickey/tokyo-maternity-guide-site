@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 780">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-720 0 2880 780">
 <clipPath id="margin"><path clip-rule="evenodd" d="M0 0H1440V780H0Z M430 0H1010V640H430Z"/></clipPath>
 <g clip-path="url(#margin)"><g class="far" fill="#fff">
 <g>
@@ -214,6 +214,29 @@
 <path fill="#FFFFFF" d="M0 22.8Q691.2 -19.0 1440.0 30.4V76H0Z"/>
 </svg>
 <svg x="1056" y="576" width="78" height="112" viewBox="0 0 60 86" preserveAspectRatio="none" fill="none">
+<g stroke="#4A3B2C" stroke-linejoin="round" stroke-linecap="round">
+<rect x="25.5" y="70" width="9" height="13" rx="2" fill="#C68B4F" stroke-width="2.6">
+</rect>
+<path d="M30 34L54 71H6Z" fill="#4FAE86" stroke-width="2.8">
+</path>
+<path d="M30 19L49 51H11Z" fill="#5FB98F" stroke-width="2.8">
+</path>
+<path d="M30 5L43 31H17Z" fill="#74C7A0" stroke-width="2.8">
+</path>
+<path d="M30 5L36.5 18Q33.5 21 30 17.5Q26.5 21 23.5 18Z" fill="#fff" stroke-width="2">
+</path>
+</g>
+<circle cx="24" cy="42" r="2.8" fill="#E96D5D">
+</circle>
+<circle cx="36" cy="45" r="2.8" fill="#FFD44F">
+</circle>
+<circle cx="20" cy="62" r="3" fill="#FFD44F">
+</circle>
+<circle cx="31" cy="60" r="3" fill="#F7A8A2">
+</circle>
+<circle cx="42" cy="64" r="3" fill="#E96D5D">
+</circle>
+
 <path d="M10.500 51.500L19 37Q22.500 41 19.500 44Q20 48 15.500 47.500Q14 52 10.500 51.500Z" stroke="#4A3B2C" stroke-linejoin="round" fill="#fff" stroke-width="2">
 </path>
 <path transform="matrix(-1 0 0 1 60 0)" d="M10.500 51.500L19 37Q22.500 41 19.500 44Q20 48 15.500 47.500Q14 52 10.500 51.500Z" stroke="#4A3B2C" stroke-linejoin="round" fill="#fff" stroke-width="2">
@@ -251,4 +274,7 @@
 </path>
 </g>
 </svg>
+<path fill="#E3EEF6" d="M0 648 Q-360 688 -720 648 V780H0Z M1440 588 Q1800 628 2160 588 V780H1440Z"/>
+<path fill="#CBDFEC" d="M0 672.8 Q-360 636.8 -720 672.8 V780H0Z M1440 689.2 Q1800 653.2 2160 689.2 V780H1440Z"/>
+<path fill="#FFFFFF" d="M0 726.8 Q-360 741.8 -720 726.8 V780H0Z M1440 734.4 Q1800 749.4 2160 734.4 V780H1440Z"/>
 </svg>
