@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 820">
+<circle cx="720" cy="495" r="165" fill="#FCE7A9" opacity=".7">
+</circle>
+<style>@media(prefers-reduced-motion:no-preference){.cloud{animation:float 14s ease-in-out infinite}@keyframes float{50%{transform:translateX(26px)}}}</style>
+<g class="cloud" opacity="0.85" style="animation-delay: 0s;">
+<svg xmlns="http://www.w3.org/2000/svg" aria-label="云" width="170" height="70" viewBox="0 0 120 50" x="130" y="190">
+<path fill="#fff" d="M20 48a18 18 0 1 1 6-35 26 26 0 0 1 48-3 20 20 0 0 1 28 15 12 12 0 0 1-2 23Z">
+</path>
+</svg>
+</g>
+<g class="cloud" opacity="0.85" style="animation-delay: -4s;">
+<svg xmlns="http://www.w3.org/2000/svg" aria-label="云" width="170" height="70" viewBox="0 0 120 50" x="1130" y="270">
+<path fill="#fff" d="M20 48a18 18 0 1 1 6-35 26 26 0 0 1 48-3 20 20 0 0 1 28 15 12 12 0 0 1-2 23Z">
+</path>
+</svg>
+</g>
+<g class="cloud" opacity="0.55" style="animation-delay: -8s;">
+<svg xmlns="http://www.w3.org/2000/svg" aria-label="云" width="140" height="58" viewBox="0 0 120 50" x="330" y="430">
+<path fill="#fff" d="M20 48a18 18 0 1 1 6-35 26 26 0 0 1 48-3 20 20 0 0 1 28 15 12 12 0 0 1-2 23Z">
+</path>
+</svg>
+</g>
+<svg xmlns="http://www.w3.org/2000/svg" aria-label="山丘" width="1440" height="330" viewBox="0 0 1440 330" x="0" y="490">
+<path fill="#D9EFDD" d="M0 148.5Q331.2 -49.5 720.0 115.5Q1108.8 280.5 1440.0 66.0V330H0Z">
+</path>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" aria-label="山丘" width="1440" height="240" viewBox="0 0 1440 240" x="0" y="580">
+<path fill="#A9DBC0" d="M0 84.0Q432.0 204.0 806.4 84.0Q1180.8 -36.0 1440.0 108.0V240H0Z">
+</path>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-label="产院" class="" width="145" height="140" viewBox="7.4 8.3 5.8 5.6" fill="none" x="210" y="515">
+<path id="u1Vector_14" d="M11.55 10.45H8.98333C8.67958 10.45 8.43333 10.6962 8.43333 11V13.0167C8.43333 13.3204 8.67958 13.5667 8.98333 13.5667H11.55C11.8538 13.5667 12.1 13.3204 12.1 13.0167V11C12.1 10.6962 11.8538 10.45 11.55 10.45Z" fill="#FFFDF8" stroke-width="0.366667" stroke="#4A3B2C">
+</path>
+<path id="u1Vector_15" d="M10.2667 8.61667L12.8333 10.8167H7.7L10.2667 8.61667Z" fill="#F7A8A2" stroke-width="0.366667" stroke-linecap="round" stroke-linejoin="round" stroke="#4A3B2C">
+</path>
+<path id="u1Vector_16" d="M10.45 11.3667C10.45 11.2654 10.3679 11.1833 10.2667 11.1833C10.1654 11.1833 10.0833 11.2654 10.0833 11.3667V12.2833C10.0833 12.3846 10.1654 12.4667 10.2667 12.4667C10.3679 12.4667 10.45 12.3846 10.45 12.2833V11.3667Z" fill="#44AC84">
+</path>
+<path id="u1Vector_17" d="M10.725 11.6417H9.80833C9.70708 11.6417 9.625 11.7237 9.625 11.825C9.625 11.9263 9.70708 12.0083 9.80833 12.0083H10.725C10.8263 12.0083 10.9083 11.9263 10.9083 11.825C10.9083 11.7237 10.8263 11.6417 10.725 11.6417Z" fill="#44AC84">
+</path>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-label="东京塔" class="" width="158" height="285" viewBox="14.1 4 6.2 11.2" fill="none" x="1090" y="380">
+<path id="u2Vector_10" d="M17.4167 4.44583C17.4167 4.31927 17.3141 4.21667 17.1875 4.21667C17.0609 4.21667 16.9583 4.31927 16.9583 4.44583V6.00417C16.9583 6.13073 17.0609 6.23333 17.1875 6.23333C17.3141 6.23333 17.4167 6.13073 17.4167 6.00417V4.44583Z" fill="#E96D5D" stroke-width="0.20625" stroke="#4A3B2C">
+</path>
+<path id="u2Vector_11" d="M16.6833 6.05H17.6917L19.8917 14.85H18.2417L17.6 12.65H16.775L16.1333 14.85H14.4833L16.6833 6.05Z" fill="#E96D5D" stroke-width="0.366667" stroke-linecap="round" stroke-linejoin="round" stroke="#4A3B2C">
+</path>
+<path id="u2Vector_12" d="M18.15 8.20417H16.225C16.1491 8.20417 16.0875 8.26573 16.0875 8.34167V8.61667C16.0875 8.69261 16.1491 8.75417 16.225 8.75417H18.15C18.2259 8.75417 18.2875 8.69261 18.2875 8.61667V8.34167C18.2875 8.26573 18.2259 8.20417 18.15 8.20417Z" fill="#FFFDF8" stroke-width="0.275" stroke="#4A3B2C">
+</path>
+<path id="u2Vector_13" d="M18.7 10.9542H15.675C15.5991 10.9542 15.5375 11.0157 15.5375 11.0917V11.4583C15.5375 11.5343 15.5991 11.5958 15.675 11.5958H18.7C18.7759 11.5958 18.8375 11.5343 18.8375 11.4583V11.0917C18.8375 11.0157 18.7759 10.9542 18.7 10.9542Z" fill="#FFFDF8" stroke-width="0.275" stroke="#4A3B2C">
+</path>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" aria-label="山丘" width="1440" height="110" viewBox="0 0 1440 110" x="0" y="710">
+<path fill="#CBEAD8" d="M0 33.0Q691.2 -27.5 1440.0 44.0V110H0Z">
+</path>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-label="婴儿车" class="" width="182" height="150" viewBox="8.6 10.3 9 7.4" fill="none" x="629" y="584">
+<path id="u3Vector_20" d="M8.98333 11.3667L10.2667 11.55L11.1833 13.75" stroke-width="0.458333" stroke-linecap="round" stroke-linejoin="round" stroke="#4A3B2C">
+</path>
+<path id="u3Vector_21" d="M11 14.4833C11 12.2833 12.65 10.6333 14.85 10.6333V14.4833H11Z" fill="#F7A8A2" stroke-width="0.4125" stroke-linecap="round" stroke-linejoin="round" stroke="#4A3B2C">
+</path>
+<path id="u3Vector_22" d="M10.6333 13.2H17.2333C17.05 15.4 15.7667 16.3167 13.9333 16.3167C12.1 16.3167 10.8167 15.4 10.6333 13.2Z" fill="#FFFDF8" stroke-width="0.4125" stroke-linecap="round" stroke-linejoin="round" stroke="#4A3B2C">
+</path>
+<path id="u3Vector_23" d="M14.025 15.0104C14.2148 15.0104 14.3688 14.8565 14.3688 14.6667C14.3688 14.4768 14.2148 14.3229 14.025 14.3229C13.8352 14.3229 13.6813 14.4768 13.6813 14.6667C13.6813 14.8565 13.8352 15.0104 14.025 15.0104Z" fill="#E3F5ED" stroke-width="0.229167" stroke="#44AC84">
+</path>
+<path id="u3Vector_24" d="M12.1917 17.3938C12.5334 17.3938 12.8104 17.1167 12.8104 16.775C12.8104 16.4333 12.5334 16.1562 12.1917 16.1562C11.8499 16.1562 11.5729 16.4333 11.5729 16.775C11.5729 17.1167 11.8499 17.3938 12.1917 17.3938Z" fill="#F6CB44" stroke-width="0.4125" stroke="#4A3B2C">
+</path>
+<path id="u3Vector_25" d="M15.8583 17.3938C16.2001 17.3938 16.4771 17.1167 16.4771 16.775C16.4771 16.4333 16.2001 16.1562 15.8583 16.1562C15.5166 16.1562 15.2396 16.4333 15.2396 16.775C15.2396 17.1167 15.5166 17.3938 15.8583 17.3938Z" fill="#F6CB44" stroke-width="0.4125" stroke="#4A3B2C">
+</path>
+<path id="u3Vector_26" d="M12.1917 17.05C12.3435 17.05 12.4667 16.9269 12.4667 16.775C12.4667 16.6231 12.3435 16.5 12.1917 16.5C12.0398 16.5 11.9167 16.6231 11.9167 16.775C11.9167 16.9269 12.0398 17.05 12.1917 17.05Z" fill="#FFFDF8">
+</path>
+<path id="u3Vector_27" d="M15.8583 17.05C16.0102 17.05 16.1333 16.9269 16.1333 16.775C16.1333 16.6231 16.0102 16.5 15.8583 16.5C15.7065 16.5 15.5833 16.6231 15.5833 16.775C15.5833 16.9269 15.7065 17.05 15.8583 17.05Z" fill="#FFFDF8">
+</path>
+</svg>
+</svg>

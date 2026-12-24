@@ -1,0 +1,470 @@
+<svg class="sc m" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 780" role="img">
+
+<defs>
+<linearGradient id="sm" x1="0" y1="0" x2="0" y2="1">
+<stop stop-color="#DDEBF7">
+</stop>
+<stop offset=".5" stop-color="#F1EEF7">
+</stop>
+<stop offset="1" stop-color="#FFF1E2">
+</stop>
+</linearGradient>
+</defs>
+<rect width="390" height="780" fill="url(#sm)">
+</rect>
+<circle cx="195" cy="475" r="115" fill="#FCE7A9" opacity=".7">
+</circle>
+<svg x="24" y="380" width="76" height="32" viewBox="0 0 120 50" opacity="0.85">
+<path fill="#fff" d="M20 48a18 18 0 1 1 6-35 26 26 0 0 1 48-3 20 20 0 0 1 28 15 12 12 0 0 1-2 23Z">
+</path>
+</svg>
+<svg x="296" y="430" width="72" height="30" viewBox="0 0 120 50" opacity="0.85">
+<path fill="#fff" d="M20 48a18 18 0 1 1 6-35 26 26 0 0 1 48-3 20 20 0 0 1 28 15 12 12 0 0 1-2 23Z">
+</path>
+</svg>
+<svg x="64" y="500" width="60" height="25" viewBox="0 0 120 50" opacity="0.55">
+<path fill="#fff" d="M20 48a18 18 0 1 1 6-35 26 26 0 0 1 48-3 20 20 0 0 1 28 15 12 12 0 0 1-2 23Z">
+</path>
+</svg>
+<g transform="translate(0 520)">
+<path fill="#E3EEF6" d="M0 117.0Q89.7 -39.0 195.0 91.0Q300.3 221.0 390.0 52.0V260H0Z">
+</path>
+</g>
+<g transform="translate(0 600)">
+<path fill="#CBDFEC" d="M0 63.0Q117.0 153.0 218.4 63.0Q319.8 -27.0 390.0 81.0V180H0Z">
+</path>
+</g>
+<svg x="24" y="546" width="87" height="84" viewBox="7.4 8.3 5.8 5.6" fill="none">
+<path id="q3Vector_14" d="M11.55 10.45H8.98333C8.67958 10.45 8.43333 10.6962 8.43333 11V13.0167C8.43333 13.3204 8.67958 13.5667 8.98333 13.5667H11.55C11.8538 13.5667 12.1 13.3204 12.1 13.0167V11C12.1 10.6962 11.8538 10.45 11.55 10.45Z" fill="#FFFDF8" stroke-width="0.366667" stroke="#4A3B2C">
+</path>
+<path id="q3Vector_15" d="M10.2667 8.61667L12.8333 10.8167H7.7L10.2667 8.61667Z" fill="#F7A8A2" stroke-width="0.366667" stroke-linecap="round" stroke-linejoin="round" stroke="#4A3B2C">
+</path>
+<path id="q3Vector_16" d="M10.45 11.3667C10.45 11.2654 10.3679 11.1833 10.2667 11.1833C10.1654 11.1833 10.0833 11.2654 10.0833 11.3667V12.2833C10.0833 12.3846 10.1654 12.4667 10.2667 12.4667C10.3679 12.4667 10.45 12.3846 10.45 12.2833V11.3667Z" fill="#44AC84">
+</path>
+<path id="q3Vector_17" d="M10.725 11.6417H9.80833C9.70708 11.6417 9.625 11.7237 9.625 11.825C9.625 11.9263 9.70708 12.0083 9.80833 12.0083H10.725C10.8263 12.0083 10.9083 11.9263 10.9083 11.825C10.9083 11.7237 10.8263 11.6417 10.725 11.6417Z" fill="#44AC84">
+</path>
+</svg>
+<g class="pr">
+<svg x="24" y="546" width="87" height="84" viewBox="0 0 58 56" fill="none">
+<g stroke="#4A3B2C" stroke-linejoin="round" stroke-linecap="round">
+<path d="M28.7 2.5L46 17.5Q43.5 22 39.5 18.5Q36 24 32 18.5Q28.7 23 25.5 18.5Q21.5 24 18 18.5Q14 22 11.5 17.5Z" fill="#fff" stroke-width="2.6">
+</path>
+</g>
+</svg>
+</g>
+<svg x="286" y="480" width="89" height="160" viewBox="14.1 4 6.2 11.2" fill="none">
+<path id="q4Vector_10" d="M17.4167 4.44583C17.4167 4.31927 17.3141 4.21667 17.1875 4.21667C17.0609 4.21667 16.9583 4.31927 16.9583 4.44583V6.00417C16.9583 6.13073 17.0609 6.23333 17.1875 6.23333C17.3141 6.23333 17.4167 6.13073 17.4167 6.00417V4.44583Z" fill="#E96D5D" stroke-width="0.20625" stroke="#4A3B2C">
+</path>
+<path id="q4Vector_11" d="M16.6833 6.05H17.6917L19.8917 14.85H18.2417L17.6 12.65H16.775L16.1333 14.85H14.4833L16.6833 6.05Z" fill="#E96D5D" stroke-width="0.366667" stroke-linecap="round" stroke-linejoin="round" stroke="#4A3B2C">
+</path>
+<path id="q4Vector_12" d="M18.15 8.20417H16.225C16.1491 8.20417 16.0875 8.26573 16.0875 8.34167V8.61667C16.0875 8.69261 16.1491 8.75417 16.225 8.75417H18.15C18.2259 8.75417 18.2875 8.69261 18.2875 8.61667V8.34167C18.2875 8.26573 18.2259 8.20417 18.15 8.20417Z" fill="#FFFDF8" stroke-width="0.275" stroke="#4A3B2C">
+</path>
+<path id="q4Vector_13" d="M18.7 10.9542H15.675C15.5991 10.9542 15.5375 11.0157 15.5375 11.0917V11.4583C15.5375 11.5343 15.5991 11.5958 15.675 11.5958H18.7C18.7759 11.5958 18.8375 11.5343 18.8375 11.4583V11.0917C18.8375 11.0157 18.7759 10.9542 18.7 10.9542Z" fill="#FFFDF8" stroke-width="0.275" stroke="#4A3B2C">
+</path>
+</svg>
+<svg x="314" y="460" width="32" height="32" viewBox="0 0 40 40" fill="none">
+<g stroke="#4A3B2C" stroke-linejoin="round" stroke-linecap="round">
+<path d="M20 4L24.9 14.2L36 15.7L27.9 23.5L29.9 34.6L20 29.2L10.1 34.6L12.1 23.5L4 15.7L15.1 14.2Z" fill="#FFD44F" stroke-width="3">
+</path>
+</g>
+</svg>
+<svg x="103" y="548" width="46" height="66" viewBox="0 0 60 86" fill="none">
+<g stroke="#4A3B2C" stroke-linejoin="round" stroke-linecap="round">
+<rect x="25.5" y="70" width="9" height="13" rx="2" fill="#C68B4F" stroke-width="2.6">
+</rect>
+<path d="M30 34L54 71H6Z" fill="#4FAE86" stroke-width="2.8">
+</path>
+<path d="M30 19L49 51H11Z" fill="#5FB98F" stroke-width="2.8">
+</path>
+<path d="M30 5L43 31H17Z" fill="#74C7A0" stroke-width="2.8">
+</path>
+<path d="M30 5L36.5 18Q33.5 21 30 17.5Q26.5 21 23.5 18Z" fill="#fff" stroke-width="2">
+</path>
+</g>
+<circle cx="24" cy="42" r="2.8" fill="#E96D5D">
+</circle>
+<circle cx="36" cy="45" r="2.8" fill="#FFD44F">
+</circle>
+<circle cx="20" cy="62" r="3" fill="#FFD44F">
+</circle>
+<circle cx="31" cy="60" r="3" fill="#F7A8A2">
+</circle>
+<circle cx="42" cy="64" r="3" fill="#E96D5D">
+</circle>
+</svg>
+<g transform="translate(0 704)">
+<path fill="#FFFFFF" d="M0 22.8Q187.2 -19.0 390.0 30.4V76H0Z">
+</path>
+</g>
+<clipPath id="sky"><path clip-rule="evenodd" d="M0 0H390V780H0Z M18 102H372V314H18Z"/></clipPath>
+<g clip-path="url(#sky)">
+<g class="far" fill="#fff">
+<g>
+<circle cx="126" cy="118" r="2.4">
+</circle>
+<circle cx="28" cy="418" r="2.0">
+</circle>
+<circle cx="23" cy="396" r="1.6">
+</circle>
+<circle cx="169" cy="54" r="1.7">
+</circle>
+<circle cx="166" cy="645" r="1.7">
+</circle>
+<circle cx="87" cy="489" r="2.7">
+</circle>
+<circle cx="225" cy="309" r="2.8">
+</circle>
+<circle cx="18" cy="670" r="1.9">
+</circle>
+<circle cx="56" cy="92" r="2.0">
+</circle>
+<circle cx="318" cy="141" r="2.3">
+</circle>
+<circle cx="249" cy="290" r="2.3">
+</circle>
+<circle cx="24" cy="46" r="1.8">
+</circle>
+<circle cx="265" cy="334" r="2.0">
+</circle>
+<circle cx="228" cy="353" r="2.0">
+</circle>
+<circle cx="310" cy="545" r="1.9">
+</circle>
+<circle cx="224" cy="410" r="2.7">
+</circle>
+<circle cx="284" cy="225" r="2.8">
+</circle>
+<circle cx="46" cy="326" r="2.5">
+</circle>
+<circle cx="59" cy="381" r="1.6">
+</circle>
+<circle cx="261" cy="596" r="2.3">
+</circle>
+<circle cx="341" cy="245" r="2.4">
+</circle>
+<circle cx="232" cy="452" r="2.1">
+</circle>
+<circle cx="328" cy="737" r="2.2">
+</circle>
+</g>
+<g transform="translate(0 -780)">
+<circle cx="126" cy="118" r="2.4">
+</circle>
+<circle cx="28" cy="418" r="2.0">
+</circle>
+<circle cx="23" cy="396" r="1.6">
+</circle>
+<circle cx="169" cy="54" r="1.7">
+</circle>
+<circle cx="166" cy="645" r="1.7">
+</circle>
+<circle cx="87" cy="489" r="2.7">
+</circle>
+<circle cx="225" cy="309" r="2.8">
+</circle>
+<circle cx="18" cy="670" r="1.9">
+</circle>
+<circle cx="56" cy="92" r="2.0">
+</circle>
+<circle cx="318" cy="141" r="2.3">
+</circle>
+<circle cx="249" cy="290" r="2.3">
+</circle>
+<circle cx="24" cy="46" r="1.8">
+</circle>
+<circle cx="265" cy="334" r="2.0">
+</circle>
+<circle cx="228" cy="353" r="2.0">
+</circle>
+<circle cx="310" cy="545" r="1.9">
+</circle>
+<circle cx="224" cy="410" r="2.7">
+</circle>
+<circle cx="284" cy="225" r="2.8">
+</circle>
+<circle cx="46" cy="326" r="2.5">
+</circle>
+<circle cx="59" cy="381" r="1.6">
+</circle>
+<circle cx="261" cy="596" r="2.3">
+</circle>
+<circle cx="341" cy="245" r="2.4">
+</circle>
+<circle cx="232" cy="452" r="2.1">
+</circle>
+<circle cx="328" cy="737" r="2.2">
+</circle>
+</g>
+</g>
+<g class="mid" fill="#fff">
+<g>
+<circle cx="259" cy="47" r="3.9">
+</circle>
+<circle cx="252" cy="775" r="4.1">
+</circle>
+<circle cx="111" cy="301" r="3.9">
+</circle>
+<circle cx="9" cy="360" r="3.1">
+</circle>
+<circle cx="46" cy="46" r="4.0">
+</circle>
+<circle cx="50" cy="193" r="3.4">
+</circle>
+<circle cx="340" cy="63" r="3.5">
+</circle>
+<circle cx="214" cy="689" r="4.1">
+</circle>
+<circle cx="337" cy="217" r="3.5">
+</circle>
+<circle cx="140" cy="690" r="4.3">
+</circle>
+<circle cx="59" cy="137" r="3.2">
+</circle>
+<circle cx="91" cy="378" r="3.7">
+</circle>
+<circle cx="102" cy="3" r="3.5">
+</circle>
+</g>
+<g transform="translate(0 -780)">
+<circle cx="259" cy="47" r="3.9">
+</circle>
+<circle cx="252" cy="775" r="4.1">
+</circle>
+<circle cx="111" cy="301" r="3.9">
+</circle>
+<circle cx="9" cy="360" r="3.1">
+</circle>
+<circle cx="46" cy="46" r="4.0">
+</circle>
+<circle cx="50" cy="193" r="3.4">
+</circle>
+<circle cx="340" cy="63" r="3.5">
+</circle>
+<circle cx="214" cy="689" r="4.1">
+</circle>
+<circle cx="337" cy="217" r="3.5">
+</circle>
+<circle cx="140" cy="690" r="4.3">
+</circle>
+<circle cx="59" cy="137" r="3.2">
+</circle>
+<circle cx="91" cy="378" r="3.7">
+</circle>
+<circle cx="102" cy="3" r="3.5">
+</circle>
+</g>
+</g>
+<g transform="translate(23 0)">
+<g class="near" transform="translate(0 124)" style="animation-duration:14.8s;animation-delay:-10.2s">
+<g class="spin">
+<path d="M0 -10V10M-8.700 -5L8.700 5M8.700 -5L-8.700 5M-3 -8L0 -5L3 -8M-3 8L0 5L3 8" transform="scale(1.20)" stroke="#9DBFDB" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+</path>
+</g>
+</g>
+</g>
+<g transform="translate(84 0)">
+<g class="near" transform="translate(0 297)" style="animation-duration:13.4s;animation-delay:-0.7s">
+<g class="spin">
+<path d="M0 -10V10M-8.700 -5L8.700 5M8.700 -5L-8.700 5M-3 -8L0 -5L3 -8M-3 8L0 5L3 8" transform="scale(1.23)" stroke="#9DBFDB" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+</path>
+</g>
+</g>
+</g>
+<g transform="translate(153 0)">
+<g class="near" transform="translate(0 470)" style="animation-duration:14.4s;animation-delay:-11.5s">
+<g class="spin">
+<path d="M0 -10V10M-8.700 -5L8.700 5M8.700 -5L-8.700 5M-3 -8L0 -5L3 -8M-3 8L0 5L3 8" transform="scale(1.35)" stroke="#9DBFDB" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+</path>
+</g>
+</g>
+</g>
+<g transform="translate(191 0)">
+<g class="near" transform="translate(0 643)" style="animation-duration:10.5s;animation-delay:-6.7s">
+<g class="spin">
+<path d="M0 -10V10M-8.700 -5L8.700 5M8.700 -5L-8.700 5M-3 -8L0 -5L3 -8M-3 8L0 5L3 8" transform="scale(1.08)" stroke="#9DBFDB" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+</path>
+</g>
+</g>
+</g>
+<g transform="translate(236 0)">
+<g class="near" transform="translate(0 266)" style="animation-duration:11.0s;animation-delay:-1.8s">
+<g class="spin">
+<path d="M0 -10V10M-8.700 -5L8.700 5M8.700 -5L-8.700 5M-3 -8L0 -5L3 -8M-3 8L0 5L3 8" transform="scale(0.85)" stroke="#9DBFDB" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+</path>
+</g>
+</g>
+</g>
+<g transform="translate(301 0)">
+<g class="near" transform="translate(0 439)" style="animation-duration:10.0s;animation-delay:-1.5s">
+<g class="spin">
+<path d="M0 -10V10M-8.700 -5L8.700 5M8.700 -5L-8.700 5M-3 -8L0 -5L3 -8M-3 8L0 5L3 8" transform="scale(0.84)" stroke="#9DBFDB" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+</path>
+</g>
+</g>
+</g>
+<g transform="translate(349 0)">
+<g class="near" transform="translate(0 612)" style="animation-duration:10.1s;animation-delay:-8.9s">
+<g class="spin">
+<path d="M0 -10V10M-8.700 -5L8.700 5M8.700 -5L-8.700 5M-3 -8L0 -5L3 -8M-3 8L0 5L3 8" transform="scale(1.05)" stroke="#9DBFDB" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+</path>
+</g>
+</g>
+</g>
+</g>
+<svg x="60" y="670" width="48" height="48" viewBox="0 0 64 64" fill="none">
+<g stroke="#4A3B2C" stroke-linejoin="round" stroke-linecap="round">
+<path d="M16 50H48L45 61H19Z" fill="#E7B777" stroke-width="2.6">
+</path>
+<rect x="8" y="44" width="48" height="7" rx="2" fill="#F2CB92" stroke-width="2.6">
+</rect>
+<ellipse cx="32" cy="36" rx="20" ry="9" fill="#fff" stroke-width="2.6">
+</ellipse>
+<ellipse cx="32" cy="24.5" rx="13.5" ry="7.5" fill="#fff" stroke-width="2.6">
+</ellipse>
+<circle cx="32" cy="12.5" r="6.5" fill="#F6A23C" stroke-width="2.6">
+</circle>
+<path d="M32 6.5Q36 1 42 3.5Q39 8.5 32 6.5Z" fill="#5FB98F" stroke-width="2">
+</path>
+</g>
+</svg>
+<g transform="translate(128 582) scale(1.179) translate(0 18)">
+<g class="ride">
+<g stroke="#4A3B2C" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<path d="M38 74L35 90M74 74L77 90" stroke-width="7">
+</path>
+<path d="M38 74L35 90M74 74L77 90" stroke="#FFD44F" stroke-width="2.4">
+</path>
+<path d="M14 91H90Q106 91 106 78Q106 70 98 71" stroke-width="8">
+</path>
+<path d="M14 91H90Q106 91 106 78Q106 70 98 71" stroke="#FFD44F" stroke-width="3">
+</path>
+<path d="M22 44L15 24L3 22" stroke-width="5">
+</path>
+<rect x="66" y="25" width="22" height="20" rx="3" fill="#5FB98F">
+</rect>
+<path d="M77 25V44" stroke="#FFD44F" stroke-width="5">
+</path>
+<path d="M77 25Q70 15 66 20Q65 25 77 25Q84 15 88 20Q89 25 77 25Z" fill="#FFD44F" stroke-width="2.2">
+</path>
+<path d="M22 45Q24 15 61 13V45Z" fill="#F7A8A2">
+</path>
+<path d="M42 45Q43 25 61 13" stroke-width="2.4">
+</path>
+<path d="M20 48H94Q92 77 64 77H50Q24 77 20 48Z" fill="#D9564C">
+</path>
+<rect x="15" y="42" width="84" height="11" rx="5.5" fill="#FFFFFF">
+</rect>
+<g transform="rotate(-24 42 17)">
+<path d="M29 15Q33 -5 55 -5Q50 2 55 15Z" fill="#E96D5D">
+</path>
+<rect x="25" y="12" width="34" height="9" rx="4.500" fill="#FFFFFF">
+</rect>
+<circle cx="57" cy="-4" r="5.200" fill="#FFFFFF">
+</circle>
+</g>
+</g>
+</g>
+</g>
+<svg x="270" y="674" width="44" height="44" viewBox="0 0 28 28" fill="none">
+<g stroke="#4A3B2C" stroke-linejoin="round" stroke-linecap="round">
+<rect x="5" y="11" width="18" height="12.5" rx="2.8" fill="#E96D5D" stroke-width="1.6">
+</rect>
+<rect x="3.8" y="8.2" width="20.4" height="4.4" rx="1.8" fill="#F08A7C" stroke-width="1.6">
+</rect>
+<rect x="12.1" y="8.2" width="3.8" height="15.3" fill="#FFD44F" stroke-width="1.4">
+</rect>
+<path d="M14 8.2C12.2 5.2 9.2 4.5 8.6 6.2C8.1 7.6 10.6 8.2 14 8.2ZM14 8.2C15.8 5.2 18.8 4.5 19.4 6.2C19.9 7.6 17.4 8.2 14 8.2Z" fill="#FFD44F" stroke-width="1.4">
+</path>
+</g>
+</svg>
+<g class="pm" style="animation-delay:0.8s">
+<svg x="14" y="616" width="104" height="16" viewBox="0 0 104 16" preserveAspectRatio="none" fill="none">
+<path d="M0 16Q5.2 7.2 20.8 8.0Q33.3 0 54.1 2.2Q72.8 0 83.2 8.0Q99.8 8.0 104 16Z" fill="#fff">
+</path>
+</svg>
+</g>
+<g class="pm" style="animation-delay:1.6s">
+<svg x="276" y="630" width="110" height="16" viewBox="0 0 110 16" preserveAspectRatio="none" fill="none">
+<path d="M0 16Q5.5 7.2 22.0 8.0Q35.2 0 57.2 2.2Q77.0 0 88.0 8.0Q105.6 8.0 110 16Z" fill="#fff">
+</path>
+</svg>
+</g>
+<g class="pm" style="animation-delay:0.0s">
+<svg x="104" y="606" width="46" height="11" viewBox="0 0 46 11" preserveAspectRatio="none" fill="none">
+<path d="M0 11Q2.3 5.0 9.2 5.5Q14.7 0 23.9 1.5Q32.2 0 36.8 5.5Q44.2 5.5 46 11Z" fill="#fff">
+</path>
+</svg>
+</g>
+<g class="pc" style="animation-delay:1.6s">
+<svg x="103" y="548" width="46" height="66" viewBox="0 0 60 86" preserveAspectRatio="none" fill="none">
+<path d="M10.500 51.500L19 37Q22.500 41 19.500 44Q20 48 15.500 47.500Q14 52 10.500 51.500Z" stroke="#4A3B2C" stroke-linejoin="round" fill="#fff" stroke-width="2">
+</path>
+<path transform="matrix(-1 0 0 1 60 0)" d="M10.500 51.500L19 37Q22.500 41 19.500 44Q20 48 15.500 47.500Q14 52 10.500 51.500Z" stroke="#4A3B2C" stroke-linejoin="round" fill="#fff" stroke-width="2">
+</path>
+<path d="M5.500 71.500L14 58Q17.500 61 14.800 64Q15.500 68 11 67.800Q9.500 72.500 5.500 71.500Z" stroke="#4A3B2C" stroke-linejoin="round" fill="#fff" stroke-width="2">
+</path>
+<path transform="matrix(-1 0 0 1 60 0)" d="M5.500 71.500L14 58Q17.500 61 14.800 64Q15.500 68 11 67.800Q9.500 72.500 5.500 71.500Z" stroke="#4A3B2C" stroke-linejoin="round" fill="#fff" stroke-width="2">
+</path>
+</svg>
+</g>
+<g class="pc" style="animation-delay:2.4s">
+<svg x="270" y="674" width="44" height="44" viewBox="0 0 28 28" preserveAspectRatio="none" fill="none">
+<path d="M3 10.5Q2.400 6.800 6 7Q9 6.200 11.300 8V10Q9.600 12.600 8 10.600Q5.800 13.400 3 10.500Z" stroke="#4A3B2C" stroke-linejoin="round" fill="#fff" stroke-width="1.4">
+</path>
+<path transform="matrix(-1 0 0 1 28 0)" d="M3 10.5Q2.400 6.800 6 7Q9 6.200 11.300 8V10Q9.600 12.600 8 10.600Q5.800 13.400 3 10.500Z" stroke="#4A3B2C" stroke-linejoin="round" fill="#fff" stroke-width="1.4">
+</path>
+</svg>
+</g>
+<g class="pg" style="animation-delay:0.0s">
+<svg x="0" y="700" width="390" height="80" viewBox="0 700 390 80" preserveAspectRatio="none" fill="none">
+<path d="M0 726Q45 712 90 714Q130 707 170 712Q215 705 260 711Q300 705 330 714Q365 714 390 730V780H0Z" fill="#fff">
+</path>
+</svg>
+</g>
+<path d="M0 65Q195.0 93 390 65" stroke="#4A3B2C" stroke-width="2" fill="none">
+</path>
+<rect x="30.0" y="68.3" width="5" height="5" rx="1.5" fill="#4A3B2C">
+</rect>
+<ellipse class="b b1" cx="32.5" cy="79.3" rx="5" ry="7" fill="#FFD44F">
+</ellipse>
+<rect x="62.5" y="71.8" width="5" height="5" rx="1.5" fill="#4A3B2C">
+</rect>
+<ellipse class="b b2" cx="65.0" cy="82.8" rx="5" ry="7" fill="#5FB98F">
+</ellipse>
+<rect x="95.0" y="74.5" width="5" height="5" rx="1.5" fill="#4A3B2C">
+</rect>
+<ellipse class="b b0" cx="97.5" cy="85.5" rx="5" ry="7" fill="#6FA8DC">
+</ellipse>
+<rect x="127.5" y="76.4" width="5" height="5" rx="1.5" fill="#4A3B2C">
+</rect>
+<ellipse class="b b1" cx="130.0" cy="87.4" rx="5" ry="7" fill="#F08398">
+</ellipse>
+<rect x="160.0" y="77.6" width="5" height="5" rx="1.5" fill="#4A3B2C">
+</rect>
+<ellipse class="b b2" cx="162.5" cy="88.6" rx="5" ry="7" fill="#E96D5D">
+</ellipse>
+<rect x="192.5" y="78.0" width="5" height="5" rx="1.5" fill="#4A3B2C">
+</rect>
+<ellipse class="b b0" cx="195.0" cy="89.0" rx="5" ry="7" fill="#FFD44F">
+</ellipse>
+<rect x="225.0" y="77.6" width="5" height="5" rx="1.5" fill="#4A3B2C">
+</rect>
+<ellipse class="b b1" cx="227.5" cy="88.6" rx="5" ry="7" fill="#5FB98F">
+</ellipse>
+<rect x="257.5" y="76.4" width="5" height="5" rx="1.5" fill="#4A3B2C">
+</rect>
+<ellipse class="b b2" cx="260.0" cy="87.4" rx="5" ry="7" fill="#6FA8DC">
+</ellipse>
+<rect x="290.0" y="74.5" width="5" height="5" rx="1.5" fill="#4A3B2C">
+</rect>
+<ellipse class="b b0" cx="292.5" cy="85.5" rx="5" ry="7" fill="#F08398">
+</ellipse>
+<rect x="322.5" y="71.8" width="5" height="5" rx="1.5" fill="#4A3B2C">
+</rect>
+<ellipse class="b b1" cx="325.0" cy="82.8" rx="5" ry="7" fill="#E96D5D">
+</ellipse>
+<rect x="355.0" y="68.3" width="5" height="5" rx="1.5" fill="#4A3B2C">
+</rect>
+<ellipse class="b b2" cx="357.5" cy="79.3" rx="5" ry="7" fill="#FFD44F">
+</ellipse>
+</svg>
