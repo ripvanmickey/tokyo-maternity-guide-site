@@ -1,7 +1,7 @@
 * { box-sizing:border-box; margin:0; padding:0 }
 html { scroll-behavior:smooth; color:#4a372b; background:#fff9ec; font:16px "Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif }
 html:lang(ja) { font-family:"Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif }
-:lang(zh-CN):is(header strong,.ways strong) { font-family:"Noto Sans SC","PingFang SC",sans-serif }
+:lang(zh-Hans):is(header strong,.ways strong) { font-family:"Noto Sans SC","PingFang SC",sans-serif }
 button,a { font:inherit; color:inherit; cursor:pointer; border:none; text-decoration:none; touch-action:manipulation }
 :focus-visible { outline:3px solid #2766a8; outline-offset:3px }
 section { position:relative; text-align:center; isolation:isolate }
