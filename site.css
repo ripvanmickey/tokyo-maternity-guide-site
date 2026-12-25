@@ -267,3 +267,5 @@ html.winter.new-year #home::before { background-image:url(assets/lights-still.sv
 em,.ways [lang],.author b { color:#44b383 }
 .down::before { border-color:#44b383 }
 .mint { --accent:#44b383 }
+
+.shot img, #try img[height] { height:auto }

@@ -1,4 +1,10 @@
 (() => {
+  // Browsers skip unsupported formats. Also recover if a WebP request fails.
+  document.addEventListener('error', ({ target }) => {
+    if (target instanceof HTMLImageElement && target.matches('picture.shot img')) {
+      target.parentNode.querySelector('source')?.remove()
+    }
+  }, true)
   const root = document.documentElement
   const jp = root.lang === 'ja'
   // One campaign, with exclusive end dates in Japan. Do not repeat next year.
