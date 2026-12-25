@@ -269,3 +269,9 @@ em,.ways [lang],.author b { color:#44b383 }
 .mint { --accent:#44b383 }
 
 .shot img, #try img[height] { height:auto }
+
+/* 页尾三张卡片：各自像垫在一颗小石头上，鼠标靠近哪个角，哪个角轻轻沉下去。只在鼠标设备上生效 */
+@media (min-width:761px) and (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference) {
+  .ways > div,.author { --rx:2.5deg; --ry:2.5deg; transform:perspective(900px) rotateX(calc(var(--y,0)*-1*var(--rx))) rotateY(calc(var(--x,0)*var(--ry))); box-shadow:calc(var(--x,0)*-5px) calc(10px - var(--y,0)*4px) 26px #6e4b2821; transition:transform 1.3s cubic-bezier(.34,1.5,.5,1),box-shadow .5s; transition-timing-function:linear(0,0.216,0.491,0.766,1.0,1.168,1.264,1.293,1.269,1.211,1.137,1.063,1.0,0.955,0.929,0.921,0.928,0.943,0.963,0.983,1.0,1.012,1.019,1.021,1.019,1.015,1.01,1.005,1),ease }
+  .author { --ry:1.5deg }
+}

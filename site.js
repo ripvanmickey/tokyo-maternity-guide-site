@@ -68,5 +68,22 @@
         }
       })
     }
+
+    // 页尾三张卡片：鼠标靠近哪个角，哪个角往里沉，对角翘起
+    // 用 offset 尺寸判断位置，不受倾斜影响；正中间留一小块不切换，避免来回晃
+    const rockers = [...document.querySelectorAll('.ways > div,.author')]
+    const level = el => { el.style.removeProperty('--x'); el.style.removeProperty('--y') }
+    document.addEventListener('pointermove', e => {
+      if (e.pointerType !== 'mouse') return
+      for (const el of rockers) {
+        const box = el.offsetParent.getBoundingClientRect()
+        const x = (e.clientX - box.left - el.offsetLeft) / el.offsetWidth * 2 - 1
+        const y = (e.clientY - box.top - el.offsetTop) / el.offsetHeight * 2 - 1
+        if (Math.abs(x) > 1 || Math.abs(y) > 1) { level(el); continue }
+        for (const [name, v] of [['--x', x], ['--y', y]])
+          if (Math.abs(v) > .12 || !el.style.getPropertyValue(name)) el.style.setProperty(name, v < 0 ? -1 : 1)
+      }
+    })
+    document.documentElement.addEventListener('pointerleave', () => rockers.forEach(level))
   })
 })()
